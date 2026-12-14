@@ -1,8 +1,6 @@
 # HoneyHunts
 
-Standalone, single-binary Go service (`huntme-discord`) for Final Fantasy XIV S-Rank & SS-Rank hunt notifications, S-Rank spawn mapping, FATE tracking, and Discord commands.
-
-Replaces the legacy multi-script Python setup with one lightweight, `CGO_ENABLED=0` Go binary backed by embedded SQLite (WAL mode), exact Lumina map transforms, and a single resilient Sonar WebSocket stream.
+x
 
 ## Features
 
