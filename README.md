@@ -1,6 +1,6 @@
 # honeyhunts S-rank and s-rank fates bot.
 
-Join the discord: https://discord.gg/ACePrQAmtH
+Join the Honeyhunts community [discord here](https://discord.gg/6sBwsQ3kyN)
 
 Send ffxiv s ranks to discord through webhooks. This project is connecting to a websocket from an external service providing S rank spawn and death notifications, reformats them and sends them to discord.
 includes:
