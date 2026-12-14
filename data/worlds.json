@@ -1,0 +1,623 @@
+{
+  "datacenters": [
+    {
+      "dcId": 1,
+      "name": "Elemental",
+      "region": "JP"
+    },
+    {
+      "dcId": 2,
+      "name": "Gaia",
+      "region": "JP"
+    },
+    {
+      "dcId": 3,
+      "name": "Mana",
+      "region": "JP"
+    },
+    {
+      "dcId": 4,
+      "name": "Aether",
+      "region": "NA"
+    },
+    {
+      "dcId": 5,
+      "name": "Primal",
+      "region": "NA"
+    },
+    {
+      "dcId": 6,
+      "name": "Chaos",
+      "region": "EU"
+    },
+    {
+      "dcId": 7,
+      "name": "Light",
+      "region": "EU"
+    },
+    {
+      "dcId": 8,
+      "name": "Crystal",
+      "region": "NA"
+    },
+    {
+      "dcId": 9,
+      "name": "Materia",
+      "region": "OCE"
+    },
+    {
+      "dcId": 10,
+      "name": "Meteor",
+      "region": "JP"
+    },
+    {
+      "dcId": 11,
+      "name": "Dynamis",
+      "region": "NA"
+    },
+    {
+      "dcId": 12,
+      "name": "Shadow",
+      "region": "EU"
+    },
+    {
+      "dcId": 13,
+      "name": "NA Cloud DC (Beta)",
+      "region": "R7"
+    },
+    {
+      "dcId": 99,
+      "name": "Beta",
+      "region": "R0"
+    },
+    {
+      "dcId": 101,
+      "name": "\u9646\u884C\u9E1F",
+      "region": "R5"
+    },
+    {
+      "dcId": 102,
+      "name": "\u83AB\u53E4\u529B",
+      "region": "R5"
+    },
+    {
+      "dcId": 103,
+      "name": "\u732B\u5C0F\u80D6",
+      "region": "R5"
+    },
+    {
+      "dcId": 104,
+      "name": "\u8C46\u8C46\u67F4",
+      "region": "R5"
+    },
+    {
+      "dcId": 201,
+      "name": "Eorzea",
+      "region": "R6"
+    }
+  ],
+  "worlds": [
+    {
+      "worldId": 21,
+      "name": "Ravana",
+      "dcId": 9,
+      "region": "OCE"
+    },
+    {
+      "worldId": 22,
+      "name": "Bismarck",
+      "dcId": 9,
+      "region": "OCE"
+    },
+    {
+      "worldId": 23,
+      "name": "Asura",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 24,
+      "name": "Belias",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 28,
+      "name": "Pandaemonium",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 29,
+      "name": "Shinryu",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 30,
+      "name": "Unicorn",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 31,
+      "name": "Yojimbo",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 32,
+      "name": "Zeromus",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 33,
+      "name": "Twintania",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 34,
+      "name": "Brynhildr",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 35,
+      "name": "Famfrit",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 36,
+      "name": "Lich",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 37,
+      "name": "Mateus",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 39,
+      "name": "Omega",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 40,
+      "name": "Jenova",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 41,
+      "name": "Zalera",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 42,
+      "name": "Zodiark",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 43,
+      "name": "Alexander",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 44,
+      "name": "Anima",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 45,
+      "name": "Carbuncle",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 46,
+      "name": "Fenrir",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 47,
+      "name": "Hades",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 48,
+      "name": "Ixion",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 49,
+      "name": "Kujata",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 50,
+      "name": "Typhon",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 51,
+      "name": "Ultima",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 52,
+      "name": "Valefor",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 53,
+      "name": "Exodus",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 54,
+      "name": "Faerie",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 55,
+      "name": "Lamia",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 56,
+      "name": "Phoenix",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 57,
+      "name": "Siren",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 58,
+      "name": "Garuda",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 59,
+      "name": "Ifrit",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 60,
+      "name": "Ramuh",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 61,
+      "name": "Titan",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 62,
+      "name": "Diabolos",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 63,
+      "name": "Gilgamesh",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 64,
+      "name": "Leviathan",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 65,
+      "name": "Midgardsormr",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 66,
+      "name": "Odin",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 67,
+      "name": "Shiva",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 68,
+      "name": "Atomos",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 69,
+      "name": "Bahamut",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 70,
+      "name": "Chocobo",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 71,
+      "name": "Moogle",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 72,
+      "name": "Tonberry",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 73,
+      "name": "Adamantoise",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 74,
+      "name": "Coeurl",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 75,
+      "name": "Malboro",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 76,
+      "name": "Tiamat",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 77,
+      "name": "Ultros",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 78,
+      "name": "Behemoth",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 79,
+      "name": "Cactuar",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 80,
+      "name": "Cerberus",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 81,
+      "name": "Goblin",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 82,
+      "name": "Mandragora",
+      "dcId": 10,
+      "region": "JP"
+    },
+    {
+      "worldId": 83,
+      "name": "Louisoix",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 85,
+      "name": "Spriggan",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 86,
+      "name": "Sephirot",
+      "dcId": 9,
+      "region": "OCE"
+    },
+    {
+      "worldId": 87,
+      "name": "Sophia",
+      "dcId": 9,
+      "region": "OCE"
+    },
+    {
+      "worldId": 88,
+      "name": "Zurvan",
+      "dcId": 9,
+      "region": "OCE"
+    },
+    {
+      "worldId": 90,
+      "name": "Aegis",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 91,
+      "name": "Balmung",
+      "dcId": 8,
+      "region": "NA"
+    },
+    {
+      "worldId": 92,
+      "name": "Durandal",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 93,
+      "name": "Excalibur",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 94,
+      "name": "Gungnir",
+      "dcId": 1,
+      "region": "JP"
+    },
+    {
+      "worldId": 95,
+      "name": "Hyperion",
+      "dcId": 5,
+      "region": "NA"
+    },
+    {
+      "worldId": 96,
+      "name": "Masamune",
+      "dcId": 3,
+      "region": "JP"
+    },
+    {
+      "worldId": 97,
+      "name": "Ragnarok",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 98,
+      "name": "Ridill",
+      "dcId": 2,
+      "region": "JP"
+    },
+    {
+      "worldId": 99,
+      "name": "Sargatanas",
+      "dcId": 4,
+      "region": "NA"
+    },
+    {
+      "worldId": 400,
+      "name": "Sagittarius",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 401,
+      "name": "Phantom",
+      "dcId": 6,
+      "region": "EU"
+    },
+    {
+      "worldId": 402,
+      "name": "Alpha",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 403,
+      "name": "Raiden",
+      "dcId": 7,
+      "region": "EU"
+    },
+    {
+      "worldId": 404,
+      "name": "Marilith",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 405,
+      "name": "Seraph",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 406,
+      "name": "Halicarnassus",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 407,
+      "name": "Maduin",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 408,
+      "name": "Cuchulainn",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 409,
+      "name": "Kraken",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 410,
+      "name": "Rafflesia",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 411,
+      "name": "Golem",
+      "dcId": 11,
+      "region": "NA"
+    },
+    {
+      "worldId": 3000,
+      "name": "Cloudtest01",
+      "dcId": 13,
+      "region": "R7"
+    },
+    {
+      "worldId": 3001,
+      "name": "Cloudtest02",
+      "dcId": 13,
+      "region": "R7"
+    }
+  ]
+}

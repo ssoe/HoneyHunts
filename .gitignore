@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local secrets & runtime databases (NEVER commit)
+.env
+.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Compiled binaries & release archives
+/huntme-discord
+/huntme-discord.exe
+bin/
+dist/
+*.tar.gz

@@ -1,0 +1,20 @@
+[Unit]
+Description=HuntMe Discord — Standalone FFXIV S-Rank, FATE & Mapping Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=huntme
+Group=huntme
+WorkingDirectory=/opt/huntme-discord
+ExecStart=/opt/huntme-discord/huntme-discord -env /opt/huntme-discord/.env
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/opt/huntme-discord
+
+[Install]
+WantedBy=multi-user.target

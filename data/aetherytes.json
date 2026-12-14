@@ -1,0 +1,821 @@
+[
+  {
+    "territoryId": 134,
+    "aetheryteId": 52,
+    "name": "Summerford Farms",
+    "pixelX": 1255,
+    "pixelY": 767,
+    "mapX": 26.12,
+    "mapY": 16.35
+  },
+  {
+    "territoryId": 135,
+    "aetheryteId": 10,
+    "name": "Moraby Drydocks",
+    "pixelX": 1180,
+    "pixelY": 1697,
+    "mapX": 24.62,
+    "mapY": 34.97
+  },
+  {
+    "territoryId": 137,
+    "aetheryteId": 11,
+    "name": "Costa del Sol",
+    "pixelX": 1514,
+    "pixelY": 1491,
+    "mapX": 31.31,
+    "mapY": 30.85
+  },
+  {
+    "territoryId": 137,
+    "aetheryteId": 12,
+    "name": "Wineport",
+    "pixelX": 1005,
+    "pixelY": 1027,
+    "mapX": 21.12,
+    "mapY": 21.56
+  },
+  {
+    "territoryId": 138,
+    "aetheryteId": 13,
+    "name": "Swiftperch",
+    "pixelX": 1676,
+    "pixelY": 1537,
+    "mapX": 34.55,
+    "mapY": 31.77
+  },
+  {
+    "territoryId": 138,
+    "aetheryteId": 14,
+    "name": "Aleport",
+    "pixelX": 1284,
+    "pixelY": 1242,
+    "mapX": 26.71,
+    "mapY": 25.86
+  },
+  {
+    "territoryId": 139,
+    "aetheryteId": 15,
+    "name": "Camp Bronze Lake",
+    "pixelX": 1462,
+    "pixelY": 1118,
+    "mapX": 30.27,
+    "mapY": 23.38
+  },
+  {
+    "territoryId": 140,
+    "aetheryteId": 17,
+    "name": "Horizon",
+    "pixelX": 1092,
+    "pixelY": 795,
+    "mapX": 22.86,
+    "mapY": 16.92
+  },
+  {
+    "territoryId": 141,
+    "aetheryteId": 53,
+    "name": "Black Brush Station",
+    "pixelX": 1004,
+    "pixelY": 857,
+    "mapX": 21.1,
+    "mapY": 18.16
+  },
+  {
+    "territoryId": 145,
+    "aetheryteId": 18,
+    "name": "Camp Drybone",
+    "pixelX": 637,
+    "pixelY": 1166,
+    "mapX": 13.75,
+    "mapY": 24.34
+  },
+  {
+    "territoryId": 146,
+    "aetheryteId": 19,
+    "name": "Little Ala Mhigo",
+    "pixelX": 865,
+    "pixelY": 607,
+    "mapX": 18.32,
+    "mapY": 13.15
+  },
+  {
+    "territoryId": 146,
+    "aetheryteId": 20,
+    "name": "Forgotten Springs",
+    "pixelX": 697,
+    "pixelY": 1430,
+    "mapX": 14.95,
+    "mapY": 29.63
+  },
+  {
+    "territoryId": 147,
+    "aetheryteId": 21,
+    "name": "Camp Bluefog",
+    "pixelX": 1045,
+    "pixelY": 1478,
+    "mapX": 21.92,
+    "mapY": 30.59
+  },
+  {
+    "territoryId": 147,
+    "aetheryteId": 22,
+    "name": "Ceruleum Processing Plant",
+    "pixelX": 997,
+    "pixelY": 993,
+    "mapX": 20.96,
+    "mapY": 20.88
+  },
+  {
+    "territoryId": 148,
+    "aetheryteId": 3,
+    "name": "Bentbranch Meadows",
+    "pixelX": 1037,
+    "pixelY": 1059,
+    "mapX": 21.76,
+    "mapY": 22.2
+  },
+  {
+    "territoryId": 152,
+    "aetheryteId": 4,
+    "name": "The Hawthorne Hut",
+    "pixelX": 838,
+    "pixelY": 1322,
+    "mapX": 17.78,
+    "mapY": 27.47
+  },
+  {
+    "territoryId": 153,
+    "aetheryteId": 6,
+    "name": "Camp Tranquil",
+    "pixelX": 793,
+    "pixelY": 1380,
+    "mapX": 16.88,
+    "mapY": 28.63
+  },
+  {
+    "territoryId": 153,
+    "aetheryteId": 5,
+    "name": "Quarrymill",
+    "pixelX": 1203,
+    "pixelY": 953,
+    "mapX": 25.08,
+    "mapY": 20.08
+  },
+  {
+    "territoryId": 154,
+    "aetheryteId": 7,
+    "name": "Fallgourd Float",
+    "pixelX": 980,
+    "pixelY": 1252,
+    "mapX": 20.62,
+    "mapY": 26.06
+  },
+  {
+    "territoryId": 155,
+    "aetheryteId": 23,
+    "name": "Camp Dragonhead",
+    "pixelX": 1247,
+    "pixelY": 789,
+    "mapX": 25.96,
+    "mapY": 16.8
+  },
+  {
+    "territoryId": 156,
+    "aetheryteId": 24,
+    "name": "Revenant\u0027s Toll",
+    "pixelX": 1064,
+    "pixelY": 356,
+    "mapX": 22.3,
+    "mapY": 8.13
+  },
+  {
+    "territoryId": 180,
+    "aetheryteId": 16,
+    "name": "Camp Overlook",
+    "pixelX": 907,
+    "pixelY": 811,
+    "mapX": 19.16,
+    "mapY": 17.24
+  },
+  {
+    "territoryId": 397,
+    "aetheryteId": 71,
+    "name": "Falcon\u0027s Nest",
+    "pixelX": 1474,
+    "pixelY": 1697,
+    "mapX": 32.06,
+    "mapY": 36.76
+  },
+  {
+    "territoryId": 398,
+    "aetheryteId": 76,
+    "name": "Tailfeather",
+    "pixelX": 1530,
+    "pixelY": 1052,
+    "mapX": 33.24,
+    "mapY": 23.17
+  },
+  {
+    "territoryId": 398,
+    "aetheryteId": 77,
+    "name": "Anyx Trine",
+    "pixelX": 734,
+    "pixelY": 1056,
+    "mapX": 16.47,
+    "mapY": 23.25
+  },
+  {
+    "territoryId": 400,
+    "aetheryteId": 79,
+    "name": "Zenith",
+    "pixelX": 466,
+    "pixelY": 1322,
+    "mapX": 10.82,
+    "mapY": 28.86
+  },
+  {
+    "territoryId": 400,
+    "aetheryteId": 78,
+    "name": "Moghome",
+    "pixelX": 1278,
+    "pixelY": 1580,
+    "mapX": 27.93,
+    "mapY": 34.3
+  },
+  {
+    "territoryId": 401,
+    "aetheryteId": 73,
+    "name": "Ok\u0027 Zundu",
+    "pixelX": 450,
+    "pixelY": 626,
+    "mapX": 10.48,
+    "mapY": 14.19
+  },
+  {
+    "territoryId": 401,
+    "aetheryteId": 72,
+    "name": "Camp Cloudtop",
+    "pixelX": 442,
+    "pixelY": 1548,
+    "mapX": 10.31,
+    "mapY": 33.62
+  },
+  {
+    "territoryId": 402,
+    "aetheryteId": 74,
+    "name": "Helix",
+    "pixelX": 338,
+    "pixelY": 454,
+    "mapX": 8.12,
+    "mapY": 10.57
+  },
+  {
+    "territoryId": 612,
+    "aetheryteId": 99,
+    "name": "The Peering Stones",
+    "pixelX": 1440,
+    "pixelY": 1270,
+    "mapX": 29.83,
+    "mapY": 26.42
+  },
+  {
+    "territoryId": 612,
+    "aetheryteId": 98,
+    "name": "Castrum Oriens",
+    "pixelX": 395,
+    "pixelY": 515,
+    "mapX": 8.91,
+    "mapY": 11.31
+  },
+  {
+    "territoryId": 613,
+    "aetheryteId": 105,
+    "name": "Tamamizu",
+    "pixelX": 1384,
+    "pixelY": 762,
+    "mapX": 28.71,
+    "mapY": 16.25
+  },
+  {
+    "territoryId": 613,
+    "aetheryteId": 106,
+    "name": "Onokoro",
+    "pixelX": 1112,
+    "pixelY": 440,
+    "mapX": 23.26,
+    "mapY": 9.81
+  },
+  {
+    "territoryId": 614,
+    "aetheryteId": 107,
+    "name": "Namai",
+    "pixelX": 1457,
+    "pixelY": 933,
+    "mapX": 30.17,
+    "mapY": 19.68
+  },
+  {
+    "territoryId": 614,
+    "aetheryteId": 108,
+    "name": "The House of the Fierce",
+    "pixelX": 1269,
+    "pixelY": 620,
+    "mapX": 26.4,
+    "mapY": 13.41
+  },
+  {
+    "territoryId": 620,
+    "aetheryteId": 100,
+    "name": "Ala Gannha",
+    "pixelX": 1135,
+    "pixelY": 275,
+    "mapX": 23.72,
+    "mapY": 6.51
+  },
+  {
+    "territoryId": 620,
+    "aetheryteId": 101,
+    "name": "Ala Ghiri",
+    "pixelX": 753,
+    "pixelY": 1770,
+    "mapX": 16.07,
+    "mapY": 36.43
+  },
+  {
+    "territoryId": 621,
+    "aetheryteId": 102,
+    "name": "Porta Praetoria",
+    "pixelX": 373,
+    "pixelY": 1005,
+    "mapX": 8.47,
+    "mapY": 21.12
+  },
+  {
+    "territoryId": 621,
+    "aetheryteId": 103,
+    "name": "The Ala Mhigan Quarter",
+    "pixelX": 1640,
+    "pixelY": 1675,
+    "mapX": 33.83,
+    "mapY": 34.53
+  },
+  {
+    "territoryId": 622,
+    "aetheryteId": 109,
+    "name": "Reunion",
+    "pixelX": 1580,
+    "pixelY": 1363,
+    "mapX": 32.63,
+    "mapY": 28.29
+  },
+  {
+    "territoryId": 622,
+    "aetheryteId": 110,
+    "name": "The Dawn Throne",
+    "pixelX": 1102,
+    "pixelY": 1057,
+    "mapX": 23.06,
+    "mapY": 22.16
+  },
+  {
+    "territoryId": 622,
+    "aetheryteId": 128,
+    "name": "Dhoro Iloh",
+    "pixelX": 269,
+    "pixelY": 1141,
+    "mapX": 6.39,
+    "mapY": 23.84
+  },
+  {
+    "territoryId": 813,
+    "aetheryteId": 132,
+    "name": "Fort Jobb",
+    "pixelX": 1778,
+    "pixelY": 995,
+    "mapX": 36.59,
+    "mapY": 20.92
+  },
+  {
+    "territoryId": 813,
+    "aetheryteId": 136,
+    "name": "The Ostall Imperative",
+    "pixelX": 290,
+    "pixelY": 795,
+    "mapX": 6.81,
+    "mapY": 16.92
+  },
+  {
+    "territoryId": 814,
+    "aetheryteId": 137,
+    "name": "Stilltide",
+    "pixelX": 1692,
+    "pixelY": 1313,
+    "mapX": 34.87,
+    "mapY": 27.29
+  },
+  {
+    "territoryId": 814,
+    "aetheryteId": 138,
+    "name": "Wright",
+    "pixelX": 780,
+    "pixelY": 1410,
+    "mapX": 16.62,
+    "mapY": 29.23
+  },
+  {
+    "territoryId": 814,
+    "aetheryteId": 139,
+    "name": "Tomra",
+    "pixelX": 598,
+    "pixelY": 400,
+    "mapX": 12.97,
+    "mapY": 9.01
+  },
+  {
+    "territoryId": 815,
+    "aetheryteId": 140,
+    "name": "Mord Souq",
+    "pixelX": 1270,
+    "pixelY": 800,
+    "mapX": 26.42,
+    "mapY": 17.02
+  },
+  {
+    "territoryId": 815,
+    "aetheryteId": 161,
+    "name": "The Inn at Journey\u0027s Head",
+    "pixelX": 1423,
+    "pixelY": 1332,
+    "mapX": 29.49,
+    "mapY": 27.67
+  },
+  {
+    "territoryId": 815,
+    "aetheryteId": 141,
+    "name": "Twine",
+    "pixelX": 513,
+    "pixelY": 811,
+    "mapX": 11.27,
+    "mapY": 17.24
+  },
+  {
+    "territoryId": 816,
+    "aetheryteId": 144,
+    "name": "Lydha Lran",
+    "pixelX": 680,
+    "pixelY": 1535,
+    "mapX": 14.61,
+    "mapY": 31.73
+  },
+  {
+    "territoryId": 816,
+    "aetheryteId": 145,
+    "name": "Pla Enni",
+    "pixelX": 952,
+    "pixelY": 167,
+    "mapX": 20.06,
+    "mapY": 4.34
+  },
+  {
+    "territoryId": 816,
+    "aetheryteId": 146,
+    "name": "Wolekdorf",
+    "pixelX": 1405,
+    "pixelY": 337,
+    "mapX": 29.13,
+    "mapY": 7.75
+  },
+  {
+    "territoryId": 817,
+    "aetheryteId": 142,
+    "name": "Slitherbough",
+    "pixelX": 921,
+    "pixelY": 1321,
+    "mapX": 19.44,
+    "mapY": 27.45
+  },
+  {
+    "territoryId": 817,
+    "aetheryteId": 143,
+    "name": "Fanow",
+    "pixelX": 1405,
+    "pixelY": 830,
+    "mapX": 29.13,
+    "mapY": 17.62
+  },
+  {
+    "territoryId": 818,
+    "aetheryteId": 147,
+    "name": "The Ondo Cups",
+    "pixelX": 1585,
+    "pixelY": 825,
+    "mapX": 32.73,
+    "mapY": 17.52
+  },
+  {
+    "territoryId": 818,
+    "aetheryteId": 148,
+    "name": "The Macarenses Angle",
+    "pixelX": 882,
+    "pixelY": 1242,
+    "mapX": 18.66,
+    "mapY": 25.86
+  },
+  {
+    "territoryId": 956,
+    "aetheryteId": 166,
+    "name": "The Archeion",
+    "pixelX": 1467,
+    "pixelY": 545,
+    "mapX": 30.37,
+    "mapY": 11.91
+  },
+  {
+    "territoryId": 956,
+    "aetheryteId": 167,
+    "name": "Sharlayan Hamlet",
+    "pixelX": 1032,
+    "pixelY": 975,
+    "mapX": 21.66,
+    "mapY": 20.52
+  },
+  {
+    "territoryId": 956,
+    "aetheryteId": 168,
+    "name": "Aporia",
+    "pixelX": 294,
+    "pixelY": 1326,
+    "mapX": 6.89,
+    "mapY": 27.55
+  },
+  {
+    "territoryId": 957,
+    "aetheryteId": 169,
+    "name": "Yedlihmad",
+    "pixelX": 1220,
+    "pixelY": 1652,
+    "mapX": 25.42,
+    "mapY": 34.07
+  },
+  {
+    "territoryId": 957,
+    "aetheryteId": 170,
+    "name": "The Great Work",
+    "pixelX": 498,
+    "pixelY": 1060,
+    "mapX": 10.97,
+    "mapY": 22.22
+  },
+  {
+    "territoryId": 957,
+    "aetheryteId": 171,
+    "name": "Palaka\u0027s Stand",
+    "pixelX": 1428,
+    "pixelY": 777,
+    "mapX": 29.59,
+    "mapY": 16.56
+  },
+  {
+    "territoryId": 958,
+    "aetheryteId": 172,
+    "name": "Camp Broken Glass",
+    "pixelX": 616,
+    "pixelY": 1504,
+    "mapX": 13.33,
+    "mapY": 31.11
+  },
+  {
+    "territoryId": 958,
+    "aetheryteId": 173,
+    "name": "Tertium",
+    "pixelX": 1542,
+    "pixelY": 845,
+    "mapX": 31.87,
+    "mapY": 17.92
+  },
+  {
+    "territoryId": 959,
+    "aetheryteId": 174,
+    "name": "Sinus Lacrimarum",
+    "pixelX": 457,
+    "pixelY": 1674,
+    "mapX": 10.15,
+    "mapY": 34.51
+  },
+  {
+    "territoryId": 959,
+    "aetheryteId": 175,
+    "name": "Bestways Burrow",
+    "pixelX": 1023,
+    "pixelY": 511,
+    "mapX": 21.48,
+    "mapY": 11.23
+  },
+  {
+    "territoryId": 960,
+    "aetheryteId": 179,
+    "name": "Reah Tahra",
+    "pixelX": 480,
+    "pixelY": 1290,
+    "mapX": 10.61,
+    "mapY": 26.83
+  },
+  {
+    "territoryId": 960,
+    "aetheryteId": 180,
+    "name": "Abode of the Ea",
+    "pixelX": 1085,
+    "pixelY": 365,
+    "mapX": 22.72,
+    "mapY": 8.31
+  },
+  {
+    "territoryId": 960,
+    "aetheryteId": 181,
+    "name": "Base Omicron",
+    "pixelX": 1515,
+    "pixelY": 1355,
+    "mapX": 31.33,
+    "mapY": 28.13
+  },
+  {
+    "territoryId": 961,
+    "aetheryteId": 176,
+    "name": "Anagnorisis",
+    "pixelX": 1182,
+    "pixelY": 1150,
+    "mapX": 24.66,
+    "mapY": 24.02
+  },
+  {
+    "territoryId": 961,
+    "aetheryteId": 177,
+    "name": "The Twelve Wonders",
+    "pixelX": 390,
+    "pixelY": 1566,
+    "mapX": 8.81,
+    "mapY": 32.35
+  },
+  {
+    "territoryId": 961,
+    "aetheryteId": 178,
+    "name": "Poieten Oikos",
+    "pixelX": 493,
+    "pixelY": 802,
+    "mapX": 10.87,
+    "mapY": 17.06
+  },
+  {
+    "territoryId": 1187,
+    "aetheryteId": 200,
+    "name": "Wachunpelo",
+    "pixelX": 1356,
+    "pixelY": 607,
+    "mapX": 28.15,
+    "mapY": 13.15
+  },
+  {
+    "territoryId": 1187,
+    "aetheryteId": 201,
+    "name": "Worlar\u0027s Echo",
+    "pixelX": 1490,
+    "pixelY": 1659,
+    "mapX": 30.83,
+    "mapY": 34.21
+  },
+  {
+    "territoryId": 1188,
+    "aetheryteId": 202,
+    "name": "Ok\u0027hanu",
+    "pixelX": 854,
+    "pixelY": 545,
+    "mapX": 18.1,
+    "mapY": 11.91
+  },
+  {
+    "territoryId": 1188,
+    "aetheryteId": 203,
+    "name": "Many Fires",
+    "pixelX": 1565,
+    "pixelY": 1228,
+    "mapX": 32.33,
+    "mapY": 25.58
+  },
+  {
+    "territoryId": 1188,
+    "aetheryteId": 204,
+    "name": "Earthenshire",
+    "pixelX": 546,
+    "pixelY": 1335,
+    "mapX": 11.93,
+    "mapY": 27.73
+  },
+  {
+    "territoryId": 1188,
+    "aetheryteId": 238,
+    "name": "Dock Poga",
+    "pixelX": 1812,
+    "pixelY": 788,
+    "mapX": 37.28,
+    "mapY": 16.78
+  },
+  {
+    "territoryId": 1189,
+    "aetheryteId": 205,
+    "name": "Iq Br\u0027aax",
+    "pixelX": 626,
+    "pixelY": 592,
+    "mapX": 13.53,
+    "mapY": 12.85
+  },
+  {
+    "territoryId": 1189,
+    "aetheryteId": 206,
+    "name": "Mamook",
+    "pixelX": 1745,
+    "pixelY": 1550,
+    "mapX": 35.93,
+    "mapY": 32.03
+  },
+  {
+    "territoryId": 1190,
+    "aetheryteId": 207,
+    "name": "Hhusatahwi",
+    "pixelX": 1403,
+    "pixelY": 1488,
+    "mapX": 29.09,
+    "mapY": 30.79
+  },
+  {
+    "territoryId": 1190,
+    "aetheryteId": 209,
+    "name": "Mehwahhetsoan",
+    "pixelX": 1335,
+    "pixelY": 456,
+    "mapX": 27.73,
+    "mapY": 10.13
+  },
+  {
+    "territoryId": 1190,
+    "aetheryteId": 208,
+    "name": "Sheshenewezi Springs",
+    "pixelX": 732,
+    "pixelY": 909,
+    "mapX": 15.65,
+    "mapY": 19.2
+  },
+  {
+    "territoryId": 1191,
+    "aetheryteId": 210,
+    "name": "Yyasulani Station",
+    "pixelX": 1539,
+    "pixelY": 1231,
+    "mapX": 31.81,
+    "mapY": 25.64
+  },
+  {
+    "territoryId": 1191,
+    "aetheryteId": 212,
+    "name": "Electrope Strike",
+    "pixelX": 805,
+    "pixelY": 1145,
+    "mapX": 17.12,
+    "mapY": 23.92
+  },
+  {
+    "territoryId": 1191,
+    "aetheryteId": 211,
+    "name": "The Outskirts",
+    "pixelX": 802,
+    "pixelY": 441,
+    "mapX": 17.06,
+    "mapY": 9.83
+  },
+  {
+    "territoryId": 1192,
+    "aetheryteId": 213,
+    "name": "Leynode Mnemo",
+    "pixelX": 1024,
+    "pixelY": 1821,
+    "mapX": 21.5,
+    "mapY": 37.46
+  },
+  {
+    "territoryId": 1192,
+    "aetheryteId": 214,
+    "name": "Leynode Pyro",
+    "pixelX": 1681,
+    "pixelY": 741,
+    "mapX": 34.65,
+    "mapY": 15.83
+  },
+  {
+    "territoryId": 1192,
+    "aetheryteId": 215,
+    "name": "Leynode Aero",
+    "pixelX": 769,
+    "pixelY": 627,
+    "mapX": 16.4,
+    "mapY": 13.55
+  }
+]

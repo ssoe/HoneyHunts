@@ -1,0 +1,62 @@
+[
+  {
+    "fateId": 556,
+    "name": "Core Blimey",
+    "title": "Minhocao Fate - Core Blimey",
+    "command": "minhocao",
+    "category": "srank",
+    "linkedMobId": 2961,
+    "territoryId": 147,
+    "streakRequired": 0
+  },
+  {
+    "fateId": 831,
+    "name": "Cerf's Up",
+    "title": "Senmurv Fate - Cerf's Up",
+    "command": "senmurv",
+    "category": "srank",
+    "linkedMobId": 4375,
+    "territoryId": 398,
+    "streakRequired": 5
+  },
+  {
+    "fateId": 1259,
+    "name": "Not Just a Tribute",
+    "title": "Orghana Fate - Not Just a Tribute",
+    "command": "orghana",
+    "category": "srank",
+    "linkedMobId": 5986,
+    "territoryId": 622,
+    "streakRequired": 1
+  },
+  {
+    "fateId": 1862,
+    "name": "You Are What You Drink",
+    "title": "Sansheya Fate - You Are What You Drink",
+    "command": "sansheya",
+    "category": "srank",
+    "linkedMobId": 13399,
+    "territoryId": 1190,
+    "streakRequired": 3
+  },
+  {
+    "fateId": 1871,
+    "name": "The Serpentlord Seethes",
+    "title": "Ttokrrone Fate - The Serpentlord Seethes",
+    "command": "serpent",
+    "category": "worldboss",
+    "linkedMobId": 0,
+    "territoryId": 1190,
+    "streakRequired": 0
+  },
+  {
+    "fateId": 1922,
+    "name": "Mascot Murder",
+    "title": "Mica the Magical Mu Fate - Mascot Murder",
+    "command": "mascot",
+    "category": "worldboss",
+    "linkedMobId": 0,
+    "territoryId": 1192,
+    "streakRequired": 0
+  }
+]
